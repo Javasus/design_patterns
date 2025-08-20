@@ -1,6 +1,6 @@
 package org.nosulkora.designPatterns.generatingPatterns.factory;
 
-public class Programm {
+public class ProgramRun {
     public static void main(String[] args) {
         DeliveryManFactory factory = createFactoryByKey("car");
         Deliveryman deliveryMan = factory.createDeliveryMan();
