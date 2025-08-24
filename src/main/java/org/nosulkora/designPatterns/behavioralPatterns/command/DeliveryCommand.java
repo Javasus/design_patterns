@@ -1,14 +1,14 @@
 package org.nosulkora.designPatterns.behavioralPatterns.command;
 
-public class DeleteCommand implements Command {
-    DataBase dataBase;
+public class DeliveryCommand implements Command {
+    OrderBoard dataBase;
 
-    public DeleteCommand(DataBase dataBase) {
+    public DeliveryCommand(OrderBoard dataBase) {
         this.dataBase = dataBase;
     }
 
     @Override
     public void execute() {
-        dataBase.delete();
+        dataBase.delivery();
     }
 }

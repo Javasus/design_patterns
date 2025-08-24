@@ -15,6 +15,8 @@ public class AssogrammRunner {
 
         assogramm.addPosts("Третья фотография от стримерши с едой");
 
+        assogramm.removeObserver(firstSub);
+
         assogramm.removePosts("Первая фотография от стримерши!");
 
     }

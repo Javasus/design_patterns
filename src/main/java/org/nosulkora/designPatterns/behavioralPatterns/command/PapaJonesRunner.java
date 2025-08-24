@@ -2,18 +2,18 @@ package org.nosulkora.designPatterns.behavioralPatterns.command;
 
 public class PapaJonesRunner {
     public static void main(String[] args) {
-        DataBase dataBase = new DataBase();
+        OrderBoard dataBase = new OrderBoard();
 
         Deliverer deliverer = new Deliverer(
-                new InsertCommand(dataBase),
-                new UpdateCommand(dataBase),
-                new SelectCommand(dataBase),
-                new DeleteCommand(dataBase)
+                new SearchCommand(dataBase),
+                new ProcessingCommand(dataBase),
+                new AssemblyCommand(dataBase),
+                new DeliveryCommand(dataBase)
         );
 
-        deliverer.insertOrder();
-        deliverer.updateOrder();
-        deliverer.selectOrder();
-        deliverer.deleteOrder();
+        deliverer.searchOrder();
+        deliverer.processingOrder();
+        deliverer.assemblyOrder();
+        deliverer.deliveryOrder();
     }
 }

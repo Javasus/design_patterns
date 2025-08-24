@@ -2,16 +2,16 @@ package org.nosulkora.designPatterns.generatingPatterns.singleton;
 
 public class PasswordManager {
     private static PasswordManager passwordManager;
-    private static String password = "This is password manager! \n\n";
+    private static String password = "This is synchronized password manager! \n\n";
+
+    public PasswordManager() {
+    }
 
     public static synchronized PasswordManager getPasswordManager() {
         if (passwordManager == null) {
             passwordManager = new PasswordManager();
         }
         return passwordManager;
-    }
-
-    public PasswordManager() {
     }
 
     public void addPasswordManager(String line) {

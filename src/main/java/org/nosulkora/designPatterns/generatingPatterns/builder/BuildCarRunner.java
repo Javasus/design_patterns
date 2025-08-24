@@ -6,7 +6,12 @@ public class BuildCarRunner {
 
         buyer.setBuilder(new familyCar());
         Car car1 = buyer.buildCar();
-
         System.out.println(car1);
+
+        buyer.setBuilder(new SportCar());
+        Car car2 = buyer.buildCar();
+        System.out.println(car2);
+
+//        В этом примере не получается вручную пользоваться билдером.
     }
 }

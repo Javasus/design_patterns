@@ -1,7 +1,5 @@
 package org.nosulkora.designPatterns.behavioralPatterns.iterator;
 
-import org.nosulkora.designPatterns.structuralPatterns.flyweight.Deliverer;
-
 public class OzonDelivererRunner {
     public static void main(String[] args) {
         String[] skills = {"Sociability", "scooter control", "bicycle control", "punctuality", "endurance"};
